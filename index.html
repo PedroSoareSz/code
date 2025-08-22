@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Cupcake de café com chantilly</title>
+
+  <style>
+    /* Fundo suave e agradável para a página */
+    body {
+
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(120deg, rgba(87, 56, 36, 0.85) 30%, rgba(87, 56, 36, 0.85) 20%), url("assets/bg-image.jpg");
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Caixa principal da receita */
+    .receita-container {
+      background: #faf3db;
+      border-radius: 20px;
+      box-shadow: 0 0 16px rgba(60, 40, 20, 0.18);
+      max-width: 540px;
+      margin: 40px auto;
+      padding: 32px 28px 20px 28px;
+    }
+
+    /* Imagem do cupcake */
+    .receita-imagem {
+      width: 100%;
+      border-radius: 16px 16px 0 0;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    /* Título elegante */
+    .receita-titulo {
+      font-size: 2rem;
+      color: #3d3727;
+      margin-bottom: 12px;
+      font-weight: 400;
+    }
+
+    /* Informações de tempo, porções, dificuldade */
+    .receita-infos {
+      font-size: 1em;
+      margin-bottom: 18px;
+      color: #5c5438;
+    }
+
+    /* Subtítulos */
+    .receita-subtitulo {
+      font-size: 1.09em;
+      color: #3d3727;
+      margin-top: 26px;
+      margin-bottom: 7px;
+      font-weight: 600;
+    }
+
+    /* Lista de ingredientes */
+    .receita-ingredientes {
+      margin-left: 18px;
+      color: #3d3727;
+    }
+
+    /* Passo a passo */
+    .receita-modo {
+      margin-top: 18px;
+      font-size: 1em;
+      color: #5c5438;
+      line-height: 1.62;
+    }
+
+    /* Rodapé personalizado */
+    .receita-rodape {
+      text-align: center;
+      margin-top: 28px;
+      color: #7b4d12;
+      font-size: 1em;
+      letter-spacing: 0.5px;
+    }
+    .receita-rodape .coracao {
+      color: #c07a42;
+      margin: 0 3px;
+      font-size: 1.09em;
+    }
+
+    /* Adaptar pra celulares */
+    @media (max-width: 650px) {
+      .receita-container {
+        max-width: 98vw;
+        padding: 13px 3vw 13px 3vw;
+      }
+      .receita-titulo {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="receita-container">
+    <!-- Imagem do cupcake. Substitua o src por uma imagem da sua preferência! -->
+    <img class="receita-imagem" src="assets\main-image.jpg" alt="Cupcakes de café com chantilly">
+
+    <!-- Título da receita -->
+    <div class="receita-titulo">Cupcake de café com chantilly</div>
+
+    <!-- Descrição da receita -->
+    <div class="receita-infos">
+      O bolinho perfeito para acompanhar o café de todos os dias. É muito fácil e ainda por cima fica maravilhoso, com certeza vai impressionar. Faz e depois me conta o que achou! <br><br>
+      <strong>Tempo:</strong> 1h<br>
+      <strong>Rendimento:</strong> 12 porções<br>
+      <strong>Dificuldade:</strong> Fácil
+    </div>
+
+    <!-- Ingredientes -->
+    <div class="receita-subtitulo">Ingredientes</div>
+    <ul class="receita-ingredientes">
+      <li>1 e 1/2 xícaras (chá) de água morna</li>
+      <li>1 colher (sopa) de café solúvel</li>
+      <li>3 ovos</li>
+      <li>1/2 xícara (chá) de óleo</li>
+      <li>2 xícaras (chá) de açúcar</li>
+      <li>3/4 xícara (chá) de chocolate em pó</li>
+      <li>2 e 1/2 xícaras (chá) de farinha de trigo</li>
+      <li>1 colher (chá) de fermento em pó químico</li>
+      <li>1 colher (chá) de bicarbonato</li>
+      <li>1 pitada de sal</li>
+      <li>1 lata de creme de leite sem soro</li>
+      <li>1 xícara (chá) de açúcar de confeiteiro</li>
+      <li>2 colheres (sopa) de manteiga</li>
+    </ul>
+
+    <!-- Modo de preparo -->
+    <div class="receita-subtitulo">Modo de preparo</div>
+    <div class="receita-modo">
+      No liquidificador, bata a água, o café solúvel, os ovos, o óleo, o açúcar e o chocolate em pó até ficar homogêneo. Transfira para uma tigela, junte a farinha de trigo e misture com um batedor até ficar uniforme. Acrescente o fermento, o bicarbonato, o sal e misture delicadamente. Distribua em forminhas de cupcake forradas com forminhas de papel, até 3/4 da capacidade. Leve ao forno médio preaquecido, por 35 minutos ou até assar e dourar.<br><br>
+      Para o chantilly, bata os ingredientes no bolo, misturando bem até engrossar. Despeje sobre os cupcakes, decore com café solúvel e sirva em seguida ou mantenha na geladeira até o momento de servir.<br><br>
+      Para a montagem, faça um furo no centro dos cupcakes e recheie com o brigadeiro de café antes de sobrepor o chantilly. Decore com confeitos de café e finalize com frutas, chocolate ralado ou granulado.
+    </div>
+
+    <!-- Rodapé -->
+    <div class="receita-rodape">
+      Foto com <span class="coracao">♥</span> pela Rocketseat
+    </div>
+  </div>
+</body>
+</html>
